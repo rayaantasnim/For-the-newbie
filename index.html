@@ -5,29 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Rayaan Tasnim | Conquer the Universe of Coding & Web Development</title>
     
-    <!-- SEO Meta Tags -->
     <meta name="description" content="Explore the ultimate coding roadmap, competitive programming guides, VS Code extensions, and web development strategies by Rayaan Tasnim. Conquer the universe of coding and start today.">
     <meta name="keywords" content="Rayaan Tasnim, Full Stack Developer, Coding Roadmap, Competitive Programming, Web Development, VS Code Extensions, GitHub CV">
     <meta name="author" content="Rayaan Tasnim">
     <meta name="robots" content="index, follow">
     
-    <!-- Open Graph / Social Media Meta Tags -->
     <meta property="og:title" content="Rayaan Tasnim | Conquer the Universe of Coding">
     <meta property="og:description" content="Master programming, web engineering, and software architecture with curated guidelines and resources by Rayaan Tasnim.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rayaantasnim.github.io/Rayaan-Tasnim/">
     <meta property="og:image" content="hero.jpg">
 
-    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Three.js CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <!-- GSAP & ScrollTrigger CDN -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    <!-- FontAwesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <script>
@@ -53,7 +46,7 @@
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
-            background-color: #121629; /* Solid rich dark base to prevent iOS OLED subpixel dimming */
+            background-color: #121629;
         }
         #canvas-container {
             position: fixed;
@@ -64,7 +57,6 @@
             z-index: -1;
             pointer-events: none;
         }
-        /* Solid high-contrast panel style to prevent heavy iOS blur performance bottlenecks */
         .solid-panel {
             background-color: #1a2038;
             border: 1px solid rgba(255, 255, 255, 0.15);
@@ -77,6 +69,11 @@
         .glow-btn {
             position: relative;
             transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            /* Prevent Android button text wrapping/overflow bugs */
+            white-space: nowrap;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
         }
         .glow-btn::before {
             content: '';
@@ -98,24 +95,26 @@
         .card-3d:hover {
             transform: translateY(-8px) scale(1.01);
         }
+        /* Justified text alignment for clean editorial layout */
+        .text-justify-custom {
+            text-align: justify;
+            text-justify: inter-word;
+        }
     </style>
 </head>
 <body id="body" class="text-white selection:bg-cyan-500 selection:text-white">
 
-    <!-- 3D Interactive Three.js Background Canvas -->
     <div id="canvas-container"></div>
 
-    <!-- Navigation Bar with Mobile Hamburger & Folded Menu -->
     <nav class="fixed top-0 left-0 right-0 z-50 nav-solid transition-all duration-500" id="navbar">
-        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-            <a href="#" class="flex items-center space-x-3 group">
-                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 group-hover:scale-110 transition-transform">
-                    <i class="fa-solid fa-code text-white text-lg"></i>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2.5 group">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 group-hover:scale-110 transition-transform shrink-0">
+                    <i class="fa-solid fa-code text-white text-base sm:text-lg"></i>
                 </div>
-                <span class="font-extrabold text-xl tracking-tight bg-gradient-to-r from-white via-slate-100 to-cyan-400 bg-clip-text text-transparent">Rayaan Tasnim</span>
+                <span class="font-extrabold text-base sm:text-xl tracking-tight bg-gradient-to-r from-white via-slate-100 to-cyan-400 bg-clip-text text-transparent truncate">Rayaan Tasnim</span>
             </a>
             
-            <!-- Desktop Navigation Links -->
             <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-100">
                 <a href="#intro" class="hover:text-cyan-400 transition-colors">Manifesto</a>
                 <a href="#platforms" class="hover:text-cyan-400 transition-colors">Platforms</a>
@@ -124,15 +123,13 @@
                 <a href="#planning" class="hover:text-cyan-400 transition-colors">Double-Helix</a>
             </div>
 
-            <!-- Desktop Repository Button -->
             <div class="hidden md:block">
-                <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn px-5 py-2.5 rounded-full bg-slate-900 text-cyan-400 font-bold text-sm border border-cyan-500/30 flex items-center space-x-2 hover:bg-cyan-500 hover:text-slate-950 transition-all">
-                    <i class="fa-brands fa-github text-lg"></i>
+                <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn px-5 py-2.5 rounded-full bg-slate-900 text-cyan-400 font-bold text-sm border border-cyan-500/30 hover:bg-cyan-500 hover:text-slate-950 transition-all">
+                    <i class="fa-brands fa-github text-lg mr-2"></i>
                     <span>Repository</span>
                 </a>
             </div>
 
-            <!-- Mobile Hamburger Button -->
             <div class="md:hidden flex items-center">
                 <button id="menu-btn" aria-label="Toggle Menu" class="w-10 h-10 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center text-cyan-400 focus:outline-none">
                     <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
@@ -140,84 +137,81 @@
             </div>
         </div>
 
-        <!-- Mobile Folded Menu (Slide Down) -->
-        <div id="mobile-menu" class="hidden md:hidden nav-solid border-t border-slate-700 px-6 py-6 space-y-4">
-            <a href="#intro" class="mobile-link block text-base font-bold text-slate-100 hover:text-cyan-400 transition-colors">Manifesto</a>
-            <a href="#platforms" class="mobile-link block text-base font-bold text-slate-100 hover:text-cyan-400 transition-colors">Platforms</a>
-            <a href="#extensions" class="mobile-link block text-base font-bold text-slate-100 hover:text-cyan-400 transition-colors">Extensions</a>
-            <a href="#webdev" class="mobile-link block text-base font-bold text-slate-100 hover:text-cyan-400 transition-colors">Web Dev</a>
-            <a href="#planning" class="mobile-link block text-base font-bold text-slate-100 hover:text-cyan-400 transition-colors">Double-Helix</a>
+        <div id="mobile-menu" class="hidden md:hidden nav-solid border-t border-slate-700 px-4 py-5 space-y-3">
+            <a href="#intro" class="mobile-link block text-sm font-bold text-slate-100 hover:text-cyan-400 transition-colors py-1">Manifesto</a>
+            <a href="#platforms" class="mobile-link block text-sm font-bold text-slate-100 hover:text-cyan-400 transition-colors py-1">Platforms</a>
+            <a href="#extensions" class="mobile-link block text-sm font-bold text-slate-100 hover:text-cyan-400 transition-colors py-1">Extensions</a>
+            <a href="#webdev" class="mobile-link block text-sm font-bold text-slate-100 hover:text-cyan-400 transition-colors py-1">Web Dev</a>
+            <a href="#planning" class="mobile-link block text-sm font-bold text-slate-100 hover:text-cyan-400 transition-colors py-1">Double-Helix</a>
             <div class="pt-2">
-                <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn w-full py-3 rounded-xl bg-slate-900 text-cyan-400 font-bold text-sm border border-cyan-500/30 flex items-center justify-center space-x-2">
-                    <i class="fa-brands fa-github text-lg"></i>
+                <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn w-full py-3 px-4 rounded-xl bg-slate-900 text-cyan-400 font-bold text-xs sm:text-sm border border-cyan-500/30">
+                    <i class="fa-brands fa-github text-base mr-2"></i>
                     <span>Repository</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <!-- 1. Hero Banner -->
-    <section class="relative min-h-screen flex items-center justify-center pt-28 pb-20 px-6 overflow-hidden">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
-                <div class="inline-flex items-center space-x-2 px-4 py-2 rounded-full bg-cyan-500/20 border border-cyan-400/40 text-cyan-300 text-xs sm:text-sm font-bold shadow-sm animate-bounce">
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-12 px-4 sm:px-6 overflow-hidden">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10 w-full">
+            <div class="lg:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-cyan-500/20 border border-cyan-400/40 text-cyan-300 text-xs sm:text-sm font-bold shadow-sm animate-bounce">
                     <i class="fa-solid fa-rocket"></i>
                     <span>Conquer the Universe of Coding Today</span>
                 </div>
-                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight text-white leading-[1.1]">
+                <h1 class="text-3xl sm:text-5xl lg:text-7xl font-black tracking-tight text-white leading-[1.15]">
                     Ready to <span class="bg-gradient-to-r from-cyan-400 via-teal-300 to-indigo-400 bg-clip-text text-transparent">dominate</span> the world of coding?
                 </h1>
-                <p class="text-lg sm:text-xl text-slate-100 max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+                <p class="text-sm sm:text-lg text-slate-100 max-w-2xl mx-auto lg:mx-0 font-medium leading-relaxed text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                     From absolute basics to competitive programming glory, our step-by-step roadmap guides you flawlessly through interactive online environments, professional VS Code setups, and advanced problem-solving platforms. No confusion, no roadblocks—just pure mastery.
                 </p>
-                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
-                    <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-extrabold text-base flex items-center justify-center space-x-3 shadow-xl shadow-cyan-500/25 hover:scale-105 transition-all">
-                        <span>Grab Ultimate Guideline</span>
-                        <i class="fa-solid fa-arrow-right"></i>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-2">
+                    <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-extrabold text-xs sm:text-base shadow-xl shadow-cyan-500/25 hover:scale-105 transition-all">
+                        <span class="truncate">Grab Ultimate Guideline</span>
+                        <i class="fa-solid fa-arrow-right ml-2"></i>
                     </a>
-                    <a href="#platforms" class="w-full sm:w-auto px-8 py-4 rounded-2xl solid-panel text-white font-bold text-base border border-slate-600 hover:border-cyan-400 flex items-center justify-center space-x-3 transition-all">
-                        <span>Explore Roadmap</span>
-                        <i class="fa-solid fa-compass"></i>
+                    <a href="#platforms" class="glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-2xl solid-panel text-white font-bold text-xs sm:text-base border border-slate-600 hover:border-cyan-400 transition-all">
+                        <span class="truncate">Explore Roadmap</span>
+                        <i class="fa-solid fa-compass ml-2"></i>
                     </a>
                 </div>
             </div>
-            <div class="lg:col-span-5 relative group">
+            <div class="lg:col-span-5 relative group px-1 sm:px-0">
                 <div class="absolute -inset-2 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-3xl blur-xl opacity-40 group-hover:opacity-70 transition duration-700"></div>
                 <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700 card-3d">
-                    <img src="hero.jpg" alt="Hero Coding Universe" class="w-full h-[400px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                    <img src="hero.jpg" alt="Hero Coding Universe" class="w-full h-[240px] sm:h-[400px] object-cover transform group-hover:scale-105 transition-transform duration-700">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 2. Intro Section -->
-    <section id="intro" class="py-24 px-6 relative">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-5 order-2 lg:order-1 relative group">
+    <section id="intro" class="py-14 sm:py-24 px-4 sm:px-6 relative">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center w-full">
+            <div class="lg:col-span-5 order-2 lg:order-1 relative group px-1 sm:px-0">
                 <div class="absolute -inset-2 bg-gradient-to-r from-indigo-500 to-cyan-500 rounded-3xl blur-xl opacity-40 group-hover:opacity-70 transition duration-700"></div>
                 <div class="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-700 card-3d">
-                    <img src="intro.jpg" alt="Coding Workspace Intro" class="w-full h-[380px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                    <img src="intro.jpg" alt="Coding Workspace Intro" class="w-full h-[240px] sm:h-[380px] object-cover transform group-hover:scale-105 transition-transform duration-700">
                 </div>
             </div>
-            <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+            <div class="lg:col-span-7 order-1 lg:order-2 space-y-4 sm:space-y-6">
                 <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 font-bold">The Manifesto</span>
-                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">Unlock your ultimate coding superpower today.</h2>
-                <p class="text-slate-100 text-base sm:text-lg leading-relaxed font-medium [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+                <h2 class="text-2xl sm:text-5xl font-extrabold tracking-tight text-white">Unlock your ultimate coding superpower today.</h2>
+                <p class="text-slate-100 text-sm sm:text-lg leading-relaxed font-medium text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                     Stop wasting hours scrolling through random tutorials. This specific blueprint takes you from absolute beginner to Olympiad glory. It eliminates guesswork so you build real skills faster, giving you total structural clarity across languages and frameworks.
                 </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-                    <div class="p-4 rounded-2xl solid-panel border border-slate-700 flex items-start space-x-3">
-                        <div class="p-2.5 rounded-xl bg-cyan-500/20 text-cyan-400"><i class="fa-solid fa-bullseye text-lg"></i></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                    <div class="p-3.5 sm:p-4 rounded-2xl solid-panel border border-slate-700 flex items-start space-x-3">
+                        <div class="p-2.5 rounded-xl bg-cyan-500/20 text-cyan-400 shrink-0"><i class="fa-solid fa-bullseye text-base sm:text-lg"></i></div>
                         <div>
-                            <h4 class="font-bold text-white text-sm">Clear Step-by-Step</h4>
-                            <p class="text-xs text-slate-200 mt-1">Zero ambiguity on what to study next.</p>
+                            <h4 class="font-bold text-white text-xs sm:text-sm">Clear Step-by-Step</h4>
+                            <p class="text-xs text-slate-200 mt-0.5 sm:mt-1">Zero ambiguity on what to study next.</p>
                         </div>
                     </div>
-                    <div class="p-4 rounded-2xl solid-panel border border-slate-700 flex items-start space-x-3">
-                        <div class="p-2.5 rounded-xl bg-purple-500/20 text-purple-400"><i class="fa-solid fa-bolt text-lg"></i></div>
+                    <div class="p-3.5 sm:p-4 rounded-2xl solid-panel border border-slate-700 flex items-start space-x-3">
+                        <div class="p-2.5 rounded-xl bg-purple-500/20 text-purple-400 shrink-0"><i class="fa-solid fa-bolt text-base sm:text-lg"></i></div>
                         <div>
-                            <h4 class="font-bold text-white text-sm">Zero Configuration</h4>
-                            <p class="text-xs text-slate-200 mt-1">Instant pro-level toolkits & extensions.</p>
+                            <h4 class="font-bold text-white text-xs sm:text-sm">Zero Configuration</h4>
+                            <p class="text-xs text-slate-200 mt-0.5 sm:mt-1">Instant pro-level toolkits & extensions.</p>
                         </div>
                     </div>
                 </div>
@@ -225,32 +219,31 @@
         </div>
     </section>
 
-    <!-- 3. Section 3: Platforms.pdf Showcase -->
-    <section id="platforms" class="py-24 px-6 relative">
-        <div class="max-w-6xl mx-auto">
-            <div class="rounded-3xl p-8 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
-                <div class="absolute top-0 right-0 w-96 h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    <div class="lg:col-span-7 space-y-6">
+    <section id="platforms" class="py-14 sm:py-24 px-4 sm:px-6 relative">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="rounded-3xl p-5 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
+                <div class="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4 sm:space-y-6">
                         <span class="text-cyan-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 font-bold">Step 01 • Platforms Guide</span>
-                        <h3 class="text-2xl sm:text-4xl font-black text-white">Curated Competitive & Training Platforms</h3>
-                        <p class="text-slate-100 leading-relaxed font-medium [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+                        <h3 class="text-xl sm:text-4xl font-black text-white">Curated Competitive & Training Platforms</h3>
+                        <p class="text-slate-100 text-sm sm:text-base leading-relaxed font-medium text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                             Discover the ultimate problem-solving hubs. Learn how to train efficiently on AoPS, Codeforces, and top-tier competitive programming arenas designed to sharpen your algorithmic thinking and problem agility.
                         </p>
-                        <div class="flex flex-wrap gap-3 pt-2">
+                        <div class="flex flex-wrap gap-2 pt-1">
                             <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-cyan-300 border border-slate-700"><i class="fa-solid fa-trophy mr-1.5"></i> Olympiad Training</span>
                             <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-cyan-300 border border-slate-700"><i class="fa-solid fa-brain mr-1.5"></i> Algorithmic Mastery</span>
                         </div>
-                        <div class="pt-4">
-                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/Platforms.pdf" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-7 py-4 rounded-2xl bg-cyan-500 text-slate-950 font-extrabold text-sm hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20">
-                                <i class="fa-solid fa-file-pdf text-lg"></i>
-                                <span>Download Platforms PDF</span>
+                        <div class="pt-2">
+                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/Platforms.pdf" target="_blank" class="glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-cyan-500 text-slate-950 font-extrabold text-xs sm:text-sm hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20">
+                                <i class="fa-solid fa-file-pdf text-base sm:text-lg mr-2"></i>
+                                <span class="truncate">Download Platforms PDF</span>
                             </a>
                         </div>
                     </div>
                     <div class="lg:col-span-5">
                         <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-700 group">
-                            <img src="platforms.jpg" alt="Platforms Preview" class="w-full h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <img src="platforms.jpg" alt="Platforms Preview" class="w-full h-[200px] sm:h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
                         </div>
                     </div>
                 </div>
@@ -258,19 +251,18 @@
         </div>
     </section>
 
-    <!-- 4. Section 4: Extensions.pdf Showcase -->
-    <section id="extensions" class="py-24 px-6 relative">
-        <div class="max-w-6xl mx-auto">
-            <div class="rounded-3xl p-8 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
-                <div class="absolute top-0 left-0 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    <div class="lg:col-span-7 space-y-6">
+    <section id="extensions" class="py-14 sm:py-24 px-4 sm:px-6 relative">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="rounded-3xl p-5 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
+                <div class="absolute top-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4 sm:space-y-6">
                         <span class="text-indigo-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/30 font-bold">Step 02 • Editor Configuration</span>
-                        <h3 class="text-2xl sm:text-4xl font-black text-white">Stop fighting your text editor. Build the ultimate polyglot workspace.</h3>
-                        <p class="text-slate-100 leading-relaxed font-medium [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+                        <h3 class="text-xl sm:text-4xl font-black text-white">Stop fighting your text editor. Build the ultimate polyglot workspace.</h3>
+                        <p class="text-slate-100 text-sm sm:text-base leading-relaxed font-medium text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                             Whether compiling low-level performance code in C++, deploying analytical models in Python, or designing interactive user interfaces with HTML, CSS, and JavaScript, this extension blueprint delivers a seamless developer setup.
                         </p>
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1">
                             <div class="p-3.5 rounded-2xl bg-slate-900 border border-slate-700">
                                 <h5 class="text-cyan-400 font-extrabold text-xs mb-1"><i class="fa-solid fa-bolt mr-1"></i> C++ Machine</h5>
                                 <p class="text-[11px] text-slate-200">Instant compilation & memory debugging.</p>
@@ -284,16 +276,16 @@
                                 <p class="text-[11px] text-slate-200">IntelliSense & automated tag closing.</p>
                             </div>
                         </div>
-                        <div class="pt-4">
-                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/Extensions.pdf" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-7 py-4 rounded-2xl bg-indigo-600 text-white font-extrabold text-sm hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-600/20">
-                                <i class="fa-solid fa-file-pdf text-lg"></i>
-                                <span>Download Extensions PDF</span>
+                        <div class="pt-2">
+                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/Extensions.pdf" target="_blank" class="glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-indigo-600 text-white font-extrabold text-xs sm:text-sm hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-600/20">
+                                <i class="fa-solid fa-file-pdf text-base sm:text-lg mr-2"></i>
+                                <span class="truncate">Download Extensions PDF</span>
                             </a>
                         </div>
                     </div>
                     <div class="lg:col-span-5">
                         <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-700 group">
-                            <img src="extensions.jpg" alt="Extensions Preview" class="w-full h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <img src="extensions.jpg" alt="Extensions Preview" class="w-full h-[200px] sm:h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
                         </div>
                     </div>
                 </div>
@@ -301,33 +293,32 @@
         </div>
     </section>
 
-    <!-- 5. Section 5: Web Development Core Topics.pdf Showcase -->
-    <section id="webdev" class="py-24 px-6 relative">
-        <div class="max-w-6xl mx-auto">
-            <div class="rounded-3xl p-8 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
-                <div class="absolute top-0 right-0 w-96 h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none"></div>
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    <div class="lg:col-span-7 space-y-6">
+    <section id="webdev" class="py-14 sm:py-24 px-4 sm:px-6 relative">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="rounded-3xl p-5 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
+                <div class="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4 sm:space-y-6">
                         <span class="text-teal-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 font-bold">Step 03 • Web Engineering</span>
-                        <h3 class="text-2xl sm:text-4xl font-black text-white">Ready to build the web and secure a high-paying tech career?</h3>
-                        <p class="text-slate-100 leading-relaxed font-medium [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+                        <h3 class="text-xl sm:text-4xl font-black text-white">Ready to build the web and secure a high-paying tech career?</h3>
+                        <p class="text-slate-100 text-sm sm:text-base leading-relaxed font-medium text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                             Stop guessing what to learn. This blueprint breaks down the entire web development universe—from front-end interfaces to back-end logic, including Python, Node.js, and React.
                         </p>
-                        <div class="flex flex-wrap gap-3 pt-2">
+                        <div class="flex flex-wrap gap-2 pt-1">
                             <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-teal-300 border border-slate-700"><i class="fa-solid fa-road mr-1.5"></i> Career Roadmaps</span>
                             <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-teal-300 border border-slate-700"><i class="fa-solid fa-scale-balanced mr-1.5"></i> Pros & Cons</span>
                             <span class="px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-teal-300 border border-slate-700"><i class="fa-solid fa-graduation-cap mr-1.5"></i> Mentor Advice</span>
                         </div>
-                        <div class="pt-4">
-                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/1.%20Web%20Development%20Core%20Topics.pdf" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-7 py-4 rounded-2xl bg-teal-500 text-slate-950 font-extrabold text-sm hover:bg-teal-400 transition-all shadow-lg shadow-teal-500/20">
-                                <i class="fa-solid fa-file-pdf text-lg"></i>
-                                <span>Download Web Dev PDF</span>
+                        <div class="pt-2">
+                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/1.%20Web%20Development%20Core%20Topics.pdf" target="_blank" class="glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-teal-500 text-slate-950 font-extrabold text-xs sm:text-sm hover:bg-teal-400 transition-all shadow-lg shadow-teal-500/20">
+                                <i class="fa-solid fa-file-pdf text-base sm:text-lg mr-2"></i>
+                                <span class="truncate">Download Web Dev PDF</span>
                             </a>
                         </div>
                     </div>
                     <div class="lg:col-span-5">
                         <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-700 group">
-                            <img src="webdev.jpg" alt="Web Dev Preview" class="w-full h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <img src="webdev.jpg" alt="Web Dev Preview" class="w-full h-[200px] sm:h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
                         </div>
                     </div>
                 </div>
@@ -335,19 +326,18 @@
         </div>
     </section>
 
-    <!-- 6. Section 6: My Planning for Future.pdf Showcase -->
-    <section id="planning" class="py-24 px-6 relative">
-        <div class="max-w-6xl mx-auto">
-            <div class="rounded-3xl p-8 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
-                <div class="absolute bottom-0 left-0 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none"></div>
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-                    <div class="lg:col-span-7 space-y-6">
+    <section id="planning" class="py-14 sm:py-24 px-4 sm:px-6 relative">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="rounded-3xl p-5 sm:p-12 solid-panel border border-slate-700 card-3d relative overflow-hidden shadow-2xl">
+                <div class="absolute bottom-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4 sm:space-y-6">
                         <span class="text-purple-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/30 font-bold">Step 04 • Double-Helix Framework</span>
-                        <h3 class="text-2xl sm:text-4xl font-black text-white">Why choose between winning medals and making millions?</h3>
-                        <p class="text-slate-100 leading-relaxed font-medium [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+                        <h3 class="text-xl sm:text-4xl font-black text-white">Why choose between winning medals and making millions?</h3>
+                        <p class="text-slate-100 text-sm sm:text-base leading-relaxed font-medium text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                             This elite blueprint unlocks the ultimate dual-track strategy for programmers who want it all. Learn how to conquer competitive backend coding on one side, while architecting a global, high-scale SaaS empire on the other.
                         </p>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
                             <div class="p-3.5 rounded-2xl bg-slate-900 border border-slate-700">
                                 <h5 class="text-purple-400 font-extrabold text-xs mb-1"><i class="fa-solid fa-medal mr-1"></i> Track 1: Olympiad</h5>
                                 <p class="text-[11px] text-slate-200">Pure algorithmic mastery & international contests.</p>
@@ -357,16 +347,16 @@
                                 <p class="text-[11px] text-slate-200">Commercial engineering & cash-flowing software.</p>
                             </div>
                         </div>
-                        <div class="pt-4">
-                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/2.%20My%20planning%20for%20future.pdf" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-7 py-4 rounded-2xl bg-purple-600 text-white font-extrabold text-sm hover:bg-purple-500 transition-all shadow-lg shadow-purple-600/20">
-                                <i class="fa-solid fa-file-pdf text-lg"></i>
-                                <span>Download Future PDF</span>
+                        <div class="pt-2">
+                            <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/2.%20My%20planning%20for%20future.pdf" target="_blank" class="glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-purple-600 text-white font-extrabold text-xs sm:text-sm hover:bg-purple-500 transition-all shadow-lg shadow-purple-600/20">
+                                <i class="fa-solid fa-file-pdf text-base sm:text-lg mr-2"></i>
+                                <span class="truncate">Download Future PDF</span>
                             </a>
                         </div>
                     </div>
                     <div class="lg:col-span-5">
                         <div class="rounded-2xl overflow-hidden shadow-xl border border-slate-700 group">
-                            <img src="planning.jpg" alt="Planning Preview" class="w-full h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
+                            <img src="planning.jpg" alt="Planning Preview" class="w-full h-[200px] sm:h-[280px] object-cover transform group-hover:scale-105 transition-transform duration-700">
                         </div>
                     </div>
                 </div>
@@ -374,31 +364,29 @@
         </div>
     </section>
 
-    <!-- 7. Full Repository Hub -->
-    <section class="py-24 px-6 text-center relative">
-        <div class="max-w-4xl mx-auto rounded-3xl p-12 solid-panel border border-slate-700 relative overflow-hidden shadow-2xl card-3d">
+    <section class="py-14 sm:py-24 px-4 sm:px-6 text-center relative">
+        <div class="max-w-4xl mx-auto rounded-3xl p-6 sm:p-12 solid-panel border border-slate-700 relative overflow-hidden shadow-2xl card-3d w-full">
             <div class="absolute inset-0 bg-gradient-to-r from-cyan-500/10 via-indigo-500/10 to-purple-500/10 pointer-events-none"></div>
-            <div class="w-20 h-20 mx-auto mb-6 rounded-3xl overflow-hidden shadow-xl border border-slate-700">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 mx-auto mb-4 sm:mb-6 rounded-3xl overflow-hidden shadow-xl border border-slate-700">
                 <img src="github.jpg" alt="GitHub Hub" class="w-full h-full object-cover">
             </div>
-            <h3 class="text-3xl sm:text-4xl font-black text-white mb-4">Ready to conquer your future?</h3>
-            <p class="text-slate-100 mb-8 max-w-xl mx-auto text-sm sm:text-base font-medium [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
+            <h3 class="text-2xl sm:text-4xl font-black text-white mb-3 sm:mb-4">Ready to conquer your future?</h3>
+            <p class="text-slate-100 mb-6 sm:mb-8 max-w-xl mx-auto text-xs sm:text-base font-medium text-justify-custom [text-shadow:_0_1px_2px_rgba(0,0,0,0.5)]">
                 Explore the central repository hub containing all guides, configuration presets, and roadmap documentation.
             </p>
-            <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-10 py-5 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-black text-base shadow-2xl shadow-cyan-500/30 hover:scale-105 transition-all">
-                <i class="fa-brands fa-github text-xl"></i>
-                <span>Explore Full Guideline Repository</span>
+            <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-7 py-4 sm:px-10 sm:py-5 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-black text-xs sm:text-base shadow-2xl shadow-cyan-500/30 hover:scale-105 transition-all">
+                <i class="fa-brands fa-github text-lg sm:text-xl mr-2"></i>
+                <span class="truncate">Explore Full Guideline Repository</span>
             </a>
         </div>
     </section>
 
-    <!-- 8. Footer -->
-    <footer class="border-t border-slate-800 bg-[#121629] py-16 px-6 text-slate-200 text-sm relative z-10">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 items-center text-center md:text-left">
+    <footer class="border-t border-slate-800 bg-[#121629] py-10 sm:py-16 px-4 sm:px-6 text-slate-200 text-sm relative z-10">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 items-center text-center md:text-left w-full">
             <div class="space-y-3">
                 <div class="flex items-center justify-center md:justify-start space-x-3">
-                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white font-bold shadow-lg">RT</div>
-                    <span class="font-extrabold text-white text-lg tracking-tight">Rayaan Tasnim</span>
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white font-bold shadow-lg">RT</div>
+                    <span class="font-extrabold text-white text-base sm:text-lg tracking-tight">Rayaan Tasnim</span>
                 </div>
                 <p class="text-xs text-slate-300">“Don't stay a consumer. Build your legacy.”</p>
             </div>
@@ -418,9 +406,7 @@
         </div>
     </footer>
 
-    <!-- Three.js 3D Cosmic Script & Mobile Menu Toggle Script -->
     <script>
-        // Mobile Hamburger Menu Toggle Functionality
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const menuIcon = document.getElementById('menu-icon');
@@ -445,13 +431,11 @@
             });
         });
 
-        // Three.js Background Setup optimized for iOS WebKit performance & color vividness
         const scene = new THREE.Scene();
         const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
         const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
         
         renderer.setSize(window.innerWidth, window.innerHeight);
-        // Capped pixel ratio to prevent iOS mobile GPU bottlenecks and texture clipping
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
         document.getElementById('canvas-container').appendChild(renderer.domElement);
 
@@ -485,7 +469,6 @@
             mouseY = (event.clientY - window.innerHeight / 2) / (window.innerHeight / 2);
         });
 
-        // GSAP ScrollTrigger for 3D Particle Color & Background Tone Transitions
         gsap.registerPlugin(ScrollTrigger);
 
         gsap.to(particlesMaterial.color, {
