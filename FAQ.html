@@ -415,24 +415,28 @@
         <div class="max-w-5xl mx-auto rounded-3xl p-6 sm:p-10 solid-panel border border-slate-700 space-y-6">
             <h3 class="text-xl sm:text-2xl font-black text-white text-center">Quick Access to Core Guideline PDFs</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/Platforms.pdf" target="_blank" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-cyan-400 transition-all text-center space-y-2 group card-3d">
+                <button type="button" onclick="downloadLocalPdf(this, 'Platforms.pdf')" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-cyan-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer">
                     <div class="w-10 h-10 mx-auto rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center"><i class="fa-solid fa-file-pdf"></i></div>
                     <h4 class="font-bold text-xs sm:text-sm text-white group-hover:text-cyan-400">Platforms Guide PDF</h4>
-                </a>
-                <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/Extensions.pdf" target="_blank" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-indigo-400 transition-all text-center space-y-2 group card-3d">
+                </button>
+                <button type="button" onclick="downloadLocalPdf(this, 'Extensions.pdf')" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-indigo-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer">
                     <div class="w-10 h-10 mx-auto rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center"><i class="fa-solid fa-file-pdf"></i></div>
                     <h4 class="font-bold text-xs sm:text-sm text-white group-hover:text-indigo-400">Extensions PDF</h4>
-                </a>
-                <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/1.%20Web%20Development%20Core%20Topics.pdf" target="_blank" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-teal-400 transition-all text-center space-y-2 group card-3d">
+                </button>
+                <button type="button" onclick="downloadLocalPdf(this, '1. Web Development Core Topics.pdf')" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-teal-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer">
                     <div class="w-10 h-10 mx-auto rounded-xl bg-teal-500/20 text-teal-400 flex items-center justify-center"><i class="fa-solid fa-file-pdf"></i></div>
                     <h4 class="font-bold text-xs sm:text-sm text-white group-hover:text-teal-400">Web Dev PDF</h4>
-                </a>
-                <a href="https://github.com/rayaantasnim/Guideline-Teaching/blob/main/2.%20My%20planning%20for%20future.pdf" target="_blank" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-purple-400 transition-all text-center space-y-2 group card-3d">
+                </button>
+                <button type="button" onclick="downloadLocalPdf(this, '2. My planning for future.pdf')" class="p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-purple-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer">
                     <div class="w-10 h-10 mx-auto rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center"><i class="fa-solid fa-file-pdf"></i></div>
                     <h4 class="font-bold text-xs sm:text-sm text-white group-hover:text-purple-400">Future PDF</h4>
-                </a>
+                </button>
             </div>
-            <div class="pt-4 text-center">
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="index.html" class="glow-btn inline-flex items-center space-x-3 px-7 py-3.5 rounded-2xl bg-slate-800 text-cyan-400 font-bold text-sm border border-cyan-500/30 hover:bg-slate-700">
+                    <i class="fa-solid fa-arrow-left text-lg mr-2"></i>
+                    <span>Go Back to Guideline Home</span>
+                </a>
                 <a href="https://github.com/rayaantasnim/Guideline-Teaching" target="_blank" class="glow-btn inline-flex items-center space-x-3 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-bold text-sm shadow-xl shadow-cyan-500/20">
                     <i class="fa-brands fa-github text-lg mr-2"></i>
                     <span>Visit Main Repository Link</span>
@@ -467,6 +471,30 @@
     </footer>
 
     <script>
+        function downloadLocalPdf(btn, filename) {
+            if (btn.disabled) return;
+            
+            const titleElement = btn.querySelector('h4');
+            const originalText = titleElement.innerText;
+            
+            titleElement.innerText = "Downloading";
+            btn.disabled = true;
+            btn.classList.add('opacity-75', 'cursor-not-allowed', 'pointer-events-none');
+
+            const link = document.createElement('a');
+            link.href = filename;
+            link.setAttribute('download', filename);
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+
+            setTimeout(() => {
+                titleElement.innerText = originalText;
+                btn.disabled = false;
+                btn.classList.remove('opacity-75', 'cursor-not-allowed', 'pointer-events-none');
+            }, 3500);
+        }
+
         const menuBtn = document.getElementById('menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const menuIcon = document.getElementById('menu-icon');
