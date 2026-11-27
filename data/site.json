@@ -1,0 +1,56 @@
+{
+  "brand": {
+    "name": "Rayaan Tasnim",
+    "initials": "RT",
+    "quote": "“Don't stay a consumer. Build your legacy.”"
+  },
+  "repositoryCta": {
+    "label": "Repository",
+    "href": "https://github.com/rayaantasnim/Guideline-Teaching",
+    "iconClass": "fa-brands fa-github"
+  },
+  "navigation": {
+    "home": {
+      "brandHref": "#",
+      "brandIconWrapperClass": "w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 group-hover:scale-110 transition-transform shrink-0",
+      "brandIconClass": "fa-solid fa-code text-white text-base sm:text-lg",
+      "links": [
+        { "label": "Manifesto", "href": "#intro", "active": false },
+        { "label": "Platforms", "href": "#platforms", "active": false },
+        { "label": "Extensions", "href": "#extensions", "active": false },
+        { "label": "Web Dev", "href": "#webdev", "active": false },
+        { "label": "Double-Helix", "href": "#planning", "active": false },
+        { "label": "FAQ", "href": "FAQ.html", "active": false }
+      ]
+    },
+    "faq": {
+      "brandHref": "index.html",
+      "brandIconWrapperClass": "w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-400 to-indigo-600 flex items-center justify-center shadow-lg shadow-cyan-500/30 group-hover:scale-110 transition-transform shrink-0",
+      "brandIconClass": "fa-solid fa-globe text-slate-950 font-black text-base sm:text-lg",
+      "links": [
+        { "label": "Home", "href": "index.html", "active": false },
+        { "label": "Manifesto", "href": "index.html#intro", "active": false },
+        { "label": "Platforms", "href": "index.html#platforms", "active": false },
+        { "label": "Extensions", "href": "index.html#extensions", "active": false },
+        { "label": "Web Dev", "href": "index.html#webdev", "active": false },
+        { "label": "Double-Helix", "href": "index.html#planning", "active": false },
+        { "label": "FAQ", "href": "FAQ.html", "active": true }
+      ]
+    }
+  },
+  "footer": {
+    "homeBadgeClass": "w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-500 to-indigo-600 flex items-center justify-center text-white font-bold shadow-lg",
+    "faqBadgeClass": "w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-gradient-to-tr from-cyan-400 to-indigo-600 flex items-center justify-center text-slate-950 font-black shadow-lg",
+    "socials": [
+      { "label": "GitHub", "href": "https://github.com/rayaantasnim", "iconClass": "fa-brands fa-github", "external": true },
+      { "label": "LinkedIn", "href": "https://linkedin.com", "iconClass": "fa-brands fa-linkedin", "external": true },
+      { "label": "Twitter", "href": "https://twitter.com", "iconClass": "fa-brands fa-twitter", "external": true },
+      { "label": "Email", "href": "mailto:rayaantasnim@gmail.com", "iconClass": "fa-solid fa-envelope", "external": false }
+    ],
+    "copyright": "© 2026 Rayaan Tasnim. All rights reserved.",
+    "cvLink": {
+      "label": "See My Journey / GitHub CV",
+      "href": "https://rayaantasnim.github.io/Rayaan-Tasnim/"
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "effects": {
+    "scrollParticleColor": { "r": 0.6, "g": 0.2, "b": 1.0 },
+    "scrollBodyBackground": "#1b122c"
+  },
+  "hero": {
+    "badge": {
+      "iconClass": "fa-solid fa-rocket",
+      "text": "Conquer the Universe of Coding Today"
+    },
+    "headline": {
+      "prefix": "Ready to ",
+      "highlight": "dominate",
+      "suffix": " the world of coding?"
+    },
+    "description": "From absolute basics to competitive programming glory, our step-by-step roadmap guides you flawlessly through interactive online environments, professional VS Code setups, and advanced problem-solving platforms. No confusion, no roadblocks—just pure mastery.",
+    "actions": [
+      {
+        "label": "Grab Ultimate Guideline",
+        "href": "https://github.com/rayaantasnim/Guideline-Teaching",
+        "external": true,
+        "iconClass": "fa-solid fa-arrow-right ml-2",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-extrabold text-xs sm:text-base shadow-xl shadow-cyan-500/25 hover:scale-105 transition-all"
+      },
+      {
+        "label": "Explore Roadmap",
+        "href": "#platforms",
+        "external": false,
+        "iconClass": "fa-solid fa-compass ml-2",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-2xl solid-panel text-white font-bold text-xs sm:text-base border border-slate-600 hover:border-cyan-400 transition-all"
+      },
+      {
+        "label": "FAQ",
+        "href": "FAQ.html",
+        "external": false,
+        "iconClass": "fa-solid fa-circle-question ml-2",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-8 sm:py-4 rounded-2xl solid-panel text-white font-bold text-xs sm:text-base border border-slate-600 hover:border-cyan-400 transition-all"
+      }
+    ],
+    "image": {
+      "src": "hero.jpg",
+      "alt": "Hero Coding Universe"
+    }
+  },
+  "intro": {
+    "id": "intro",
+    "badge": "The Manifesto",
+    "title": "Unlock your ultimate coding superpower today.",
+    "description": "Stop wasting hours scrolling through random tutorials. This specific blueprint takes you from absolute beginner to Olympiad glory. It eliminates guesswork so you build real skills faster, giving you total structural clarity across languages and frameworks.",
+    "image": {
+      "src": "intro.jpg",
+      "alt": "Coding Workspace Intro"
+    },
+    "highlights": [
+      {
+        "iconClass": "fa-solid fa-bullseye text-base sm:text-lg",
+        "iconContainerClass": "p-2.5 rounded-xl bg-cyan-500/20 text-cyan-400 shrink-0",
+        "title": "Clear Step-by-Step",
+        "description": "Zero ambiguity on what to study next."
+      },
+      {
+        "iconClass": "fa-solid fa-bolt text-base sm:text-lg",
+        "iconContainerClass": "p-2.5 rounded-xl bg-purple-500/20 text-purple-400 shrink-0",
+        "title": "Zero Configuration",
+        "description": "Instant pro-level toolkits & extensions."
+      }
+    ]
+  },
+  "guides": [
+    {
+      "id": "platforms",
+      "glowClass": "absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none",
+      "badge": "Step 01 • Platforms Guide",
+      "badgeClass": "text-cyan-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-400/30 font-bold",
+      "title": "Curated Competitive & Training Platforms",
+      "description": "Discover the ultimate problem-solving hubs. Learn how to train efficiently on AoPS, Codeforces, and top-tier competitive programming arenas designed to sharpen your algorithmic thinking and problem agility.",
+      "featureType": "pills",
+      "features": [
+        {
+          "iconClass": "fa-solid fa-trophy mr-1.5",
+          "text": "Olympiad Training",
+          "pillClass": "px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-cyan-300 border border-slate-700"
+        },
+        {
+          "iconClass": "fa-solid fa-brain mr-1.5",
+          "text": "Algorithmic Mastery",
+          "pillClass": "px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-cyan-300 border border-slate-700"
+        }
+      ],
+      "cta": {
+        "label": "Download Platforms PDF",
+        "href": "Platforms.pdf",
+        "download": "Platforms.pdf",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-cyan-500 text-slate-950 font-extrabold text-xs sm:text-sm hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20"
+      },
+      "image": {
+        "src": "platforms.jpg",
+        "alt": "Platforms Preview"
+      }
+    },
+    {
+      "id": "extensions",
+      "glowClass": "absolute top-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none",
+      "badge": "Step 02 • Editor Configuration",
+      "badgeClass": "text-indigo-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-400/30 font-bold",
+      "title": "Stop fighting your text editor. Build the ultimate polyglot workspace.",
+      "description": "Whether compiling low-level performance code in C++, deploying analytical models in Python, or designing interactive user interfaces with HTML, CSS, and JavaScript, this extension blueprint delivers a seamless developer setup.",
+      "featureType": "cards",
+      "gridClass": "grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1",
+      "features": [
+        {
+          "iconClass": "fa-solid fa-bolt mr-1",
+          "titleClass": "text-cyan-400 font-extrabold text-xs mb-1",
+          "title": "C++ Machine",
+          "description": "Instant compilation & memory debugging."
+        },
+        {
+          "iconClass": "fa-solid fa-brain mr-1",
+          "titleClass": "text-emerald-400 font-extrabold text-xs mb-1",
+          "title": "Python Core",
+          "description": "Type-checking & background formatting."
+        },
+        {
+          "iconClass": "fa-solid fa-globe mr-1",
+          "titleClass": "text-indigo-400 font-extrabold text-xs mb-1",
+          "title": "Frontend Flow",
+          "description": "IntelliSense & automated tag closing."
+        }
+      ],
+      "cta": {
+        "label": "Download Extensions PDF",
+        "href": "Extensions.pdf",
+        "download": "Extensions.pdf",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-indigo-600 text-white font-extrabold text-xs sm:text-sm hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-600/20"
+      },
+      "image": {
+        "src": "extensions.jpg",
+        "alt": "Extensions Preview"
+      }
+    },
+    {
+      "id": "webdev",
+      "glowClass": "absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-teal-500/10 rounded-full blur-3xl pointer-events-none",
+      "badge": "Step 03 • Web Engineering",
+      "badgeClass": "text-teal-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-teal-500/20 border border-teal-400/30 font-bold",
+      "title": "Ready to build the web and secure a high-paying tech career?",
+      "description": "Stop guessing what to learn. This blueprint breaks down the entire web development universe—from front-end interfaces to back-end logic, including Python, Node.js, and React.",
+      "featureType": "pills",
+      "features": [
+        {
+          "iconClass": "fa-solid fa-road mr-1.5",
+          "text": "Career Roadmaps",
+          "pillClass": "px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-teal-300 border border-slate-700"
+        },
+        {
+          "iconClass": "fa-solid fa-scale-balanced mr-1.5",
+          "text": "Pros & Cons",
+          "pillClass": "px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-teal-300 border border-slate-700"
+        },
+        {
+          "iconClass": "fa-solid fa-graduation-cap mr-1.5",
+          "text": "Mentor Advice",
+          "pillClass": "px-3 py-1.5 rounded-full text-xs font-bold bg-slate-900 text-teal-300 border border-slate-700"
+        }
+      ],
+      "cta": {
+        "label": "Download Web Dev PDF",
+        "href": "1. Web Development Core Topics.pdf",
+        "download": "1. Web Development Core Topics.pdf",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-teal-500 text-slate-950 font-extrabold text-xs sm:text-sm hover:bg-teal-400 transition-all shadow-lg shadow-teal-500/20"
+      },
+      "image": {
+        "src": "webdev.jpg",
+        "alt": "Web Dev Preview"
+      }
+    },
+    {
+      "id": "planning",
+      "glowClass": "absolute bottom-0 left-0 w-64 sm:w-96 h-64 sm:h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none",
+      "badge": "Step 04 • Double-Helix Framework",
+      "badgeClass": "text-purple-400 font-mono text-xs uppercase tracking-widest px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/30 font-bold",
+      "title": "Why choose between winning medals and making millions?",
+      "description": "This elite blueprint unlocks the ultimate dual-track strategy for programmers who want it all. Learn how to conquer competitive backend coding on one side, while architecting a global, high-scale SaaS empire on the other.",
+      "featureType": "cards",
+      "gridClass": "grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1",
+      "features": [
+        {
+          "iconClass": "fa-solid fa-medal mr-1",
+          "titleClass": "text-purple-400 font-extrabold text-xs mb-1",
+          "title": "Track 1: Olympiad",
+          "description": "Pure algorithmic mastery & international contests."
+        },
+        {
+          "iconClass": "fa-solid fa-briefcase mr-1",
+          "titleClass": "text-cyan-400 font-extrabold text-xs mb-1",
+          "title": "Track 2: SaaS Empire",
+          "description": "Commercial engineering & cash-flowing software."
+        }
+      ],
+      "cta": {
+        "label": "Download Future PDF",
+        "href": "2. My planning for future.pdf",
+        "download": "2. My planning for future.pdf",
+        "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-purple-600 text-white font-extrabold text-xs sm:text-sm hover:bg-purple-500 transition-all shadow-lg shadow-purple-600/20"
+      },
+      "image": {
+        "src": "planning.jpg",
+        "alt": "Planning Preview"
+      }
+    }
+  ],
+  "finalCta": {
+    "image": {
+      "src": "github.jpg",
+      "alt": "GitHub Hub"
+    },
+    "title": "Ready to conquer your future?",
+    "description": "Explore the central repository hub containing all guides, configuration presets, and roadmap documentation.",
+    "cta": {
+      "label": "Explore Full Guideline Repository",
+      "href": "https://github.com/rayaantasnim/Guideline-Teaching",
+      "iconClass": "fa-brands fa-github text-lg sm:text-xl mr-2"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "effects": {
+    "scrollParticleColor": { "r": 0.4, "g": 0.3, "b": 0.9 },
+    "scrollBodyBackground": "#0d0914"
+  },
+  "hero": {
+    "backgroundImage": {
+      "src": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=2000&q=80",
+      "alt": "Global Network Background"
+    },
+    "badge": {
+      "iconClass": "fa-solid fa-earth-americas animate-spin",
+      "text": "Global Knowledge Hub • Novice FAQ"
+    },
+    "headline": {
+      "prefix": "Frequently Asked ",
+      "highlight": "Questions"
+    },
+    "description": "Explore comprehensive answers, global developer perspectives, and strategic guidance curated across 20+ essential topics for your coding journey."
+  },
+  "visualHighlights": [
+    {
+      "image": {
+        "src": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80",
+        "alt": "Matrix Code Global"
+      },
+      "eyebrow": "01. Code Mastery",
+      "eyebrowClass": "text-xs font-bold text-cyan-400 uppercase tracking-widest",
+      "title": "Algorithmic Core"
+    },
+    {
+      "image": {
+        "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+        "alt": "Software Architecture"
+      },
+      "eyebrow": "02. Engineering",
+      "eyebrowClass": "text-xs font-bold text-indigo-400 uppercase tracking-widest",
+      "title": "Full-Stack Scale"
+    },
+    {
+      "image": {
+        "src": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=80",
+        "alt": "Future Tech Innovation"
+      },
+      "eyebrow": "03. Innovation",
+      "eyebrowClass": "text-xs font-bold text-teal-400 uppercase tracking-widest",
+      "title": "Double-Helix Future"
+    }
+  ],
+  "faqs": [
+    {
+      "number": "01.",
+      "question": "What is this platform about?",
+      "answer": "This site provides a step-by-step coding blueprint to take you from an absolute beginner to an advanced programmer. It removes the guesswork by showing you exactly what to study, what platforms to use, and how to set up your tools."
+    },
+    {
+      "number": "02.",
+      "question": "Who is this roadmap designed for?",
+      "answer": "It is built for anyone wanting to master coding, especially total beginners, aspiring competitive programmers aiming for Olympiad glory, and future software engineers looking to build a career in web development."
+    },
+    {
+      "number": "03.",
+      "question": "What languages and frameworks are covered?",
+      "answer": "The guidelines focus heavily on C++ (for performance and competitive programming), Python (for core programming and logic), and web technologies like HTML, CSS, JavaScript, Node.js, and React."
+    },
+    {
+      "number": "04.",
+      "question": "What is the \"Double-Helix Framework\"?",
+      "answer": "It is a dual-track strategy designed so you don't have to choose between winning medals or making money. It teaches you Track 1: Olympiad (pure algorithmic mastery for contests) alongside Track 2: SaaS Empire (building and launching your own profitable software products)."
+    },
+    {
+      "number": "05.",
+      "question": "Do I need to install complicated software to start?",
+      "answer": "No. The guide offers automated extension setups for VS Code and directs you toward interactive online environments so you can start writing code with zero initial configuration stress."
+    },
+    {
+      "number": "06.",
+      "question": "How can I download the specific guides?",
+      "answer": "You can download dedicated PDF roadmaps directly from the site for each stage: Platforms Guide PDF (For training hubs like Codeforces), Extensions PDF (For setting up your text editor), Web Dev PDF (For front-end and back-end engineering), and Future PDF (For the Double-Helix SaaS roadmap)."
+    },
+    {
+      "number": "07.",
+      "question": "Are these resources entirely free to use?",
+      "answer": "Yes! All documentation, configuration guides, GitHub repository contents, and PDF blueprints provided here are completely free and open-source for learners worldwide."
+    },
+    {
+      "number": "08.",
+      "question": "Where can I view the source code of this website?",
+      "answer": "You can explore the entire project structure, website code, and guidelines repository directly on GitHub via the main repository link provided at the footer and navigation bar."
+    },
+    {
+      "number": "09.",
+      "question": "Can I contribute to this guideline repository?",
+      "answer": "Absolutely! Pull requests, suggestions, and community improvements are always welcome. You can fork the repository on GitHub and submit your enhancements."
+    },
+    {
+      "number": "10.",
+      "question": "How do I start with competitive programming?",
+      "answer": "Start by reviewing the Platforms PDF. It lists beginner-friendly training arenas where you can solve introductory logic puzzles before advancing to timed contests on Codeforces."
+    },
+    {
+      "number": "11.",
+      "question": "Which text editor is recommended in the guide?",
+      "answer": "Visual Studio Code (VS Code) is heavily recommended due to its speed, massive ecosystem, and the specific extension bundle detailed in our Extensions PDF."
+    },
+    {
+      "number": "12.",
+      "question": "Is web development taught from scratch?",
+      "answer": "Yes, the Web Development Core Topics PDF covers everything from foundational HTML structure and CSS styling to dynamic JavaScript behavior and full-stack frameworks."
+    },
+    {
+      "number": "13.",
+      "question": "How much time should I dedicate daily to learn coding?",
+      "answer": "Consistency beats intensity. Dedicating 2 to 3 hours of focused, distraction-free coding practice every day yields much faster progress than erratic weekend cramming sessions."
+    },
+    {
+      "number": "14.",
+      "question": "Can I learn programming if I have no mathematical background?",
+      "answer": "Yes. While competitive programming requires advanced math later on, general software engineering and web development rely much more on logic, problem decomposition, and creativity."
+    },
+    {
+      "number": "15.",
+      "question": "What should I do when I get stuck on a coding bug?",
+      "answer": "Isolate the problematic block, read error messages carefully, utilize debugger extensions, and search developer forums or documentation hubs outlined in our resources."
+    },
+    {
+      "number": "16.",
+      "question": "How do I transition from student programmer to commercial developer?",
+      "answer": "Follow Track 2 of the Double-Helix framework: build real-world applications, deploy them online, contribute to open source, and present your work through a clean GitHub CV."
+    },
+    {
+      "number": "17.",
+      "question": "Are mobile phones suitable for writing code?",
+      "answer": "While mobile devices are great for reviewing guidelines, reading PDFs, and checking documentation, heavy coding and compilation are best performed on a desktop or laptop environment."
+    },
+    {
+      "number": "18.",
+      "question": "How often are the guidelines updated?",
+      "answer": "The GitHub repository and guidelines are updated regularly to incorporate modern programming standards, new tool extensions, and optimized learning workflows."
+    },
+    {
+      "number": "19.",
+      "question": "How can I contact Rayaan Tasnim for inquiries or mentorship?",
+      "answer": "You can reach out directly via email at rayaantasnim@gmail.com or connect through GitHub, LinkedIn, and Twitter links available in the footer section."
+    },
+    {
+      "number": "20.",
+      "question": "What is the first step I should take right now?",
+      "answer": "Head back to the Home page, explore the Manifesto, and download your first PDF roadmap from the GitHub repository to begin your coding journey today!"
+    }
+  ],
+  "quickAccess": {
+    "title": "Quick Access to Core Guideline PDFs",
+    "items": [
+      {
+        "title": "Platforms Guide PDF",
+        "filename": "Platforms.pdf",
+        "cardClass": "p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-cyan-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer",
+        "iconBoxClass": "w-10 h-10 mx-auto rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center",
+        "titleClass": "font-bold text-xs sm:text-sm text-white group-hover:text-cyan-400"
+      },
+      {
+        "title": "Extensions PDF",
+        "filename": "Extensions.pdf",
+        "cardClass": "p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-indigo-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer",
+        "iconBoxClass": "w-10 h-10 mx-auto rounded-xl bg-indigo-500/20 text-indigo-400 flex items-center justify-center",
+        "titleClass": "font-bold text-xs sm:text-sm text-white group-hover:text-indigo-400"
+      },
+      {
+        "title": "Web Dev PDF",
+        "filename": "1. Web Development Core Topics.pdf",
+        "cardClass": "p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-teal-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer",
+        "iconBoxClass": "w-10 h-10 mx-auto rounded-xl bg-teal-500/20 text-teal-400 flex items-center justify-center",
+        "titleClass": "font-bold text-xs sm:text-sm text-white group-hover:text-teal-400"
+      },
+      {
+        "title": "Future PDF",
+        "filename": "2. My planning for future.pdf",
+        "cardClass": "p-4 rounded-2xl bg-slate-900 border border-slate-700 hover:border-purple-400 transition-all text-center space-y-2 group card-3d w-full cursor-pointer",
+        "iconBoxClass": "w-10 h-10 mx-auto rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center",
+        "titleClass": "font-bold text-xs sm:text-sm text-white group-hover:text-purple-400"
+      }
+    ],
+    "actions": [
+      {
+        "label": "Go Back to Guideline Home",
+        "href": "index.html",
+        "external": false,
+        "iconClass": "fa-solid fa-arrow-left text-lg mr-2",
+        "buttonClass": "glow-btn inline-flex items-center space-x-3 px-7 py-3.5 rounded-2xl bg-slate-800 text-cyan-400 font-bold text-sm border border-cyan-500/30 hover:bg-slate-700"
+      },
+      {
+        "label": "Visit Main Repository Link",
+        "href": "https://github.com/rayaantasnim/Guideline-Teaching",
+        "external": true,
+        "iconClass": "fa-brands fa-github text-lg mr-2",
+        "buttonClass": "glow-btn inline-flex items-center space-x-3 px-7 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-500 to-indigo-600 text-white font-bold text-sm shadow-xl shadow-cyan-500/20"
+      }
+    ]
+  }
+}
