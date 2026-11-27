@@ -51,7 +51,7 @@ export function initDownloadButtons() {
     });
 }
 
-export function downloadLocalPdf(btn, filename) {
+export function downloadLocalPdf(btn, filename, downloadName) {
     if (btn.disabled) return;
 
     const titleElement = btn.querySelector('h4');
@@ -65,7 +65,7 @@ export function downloadLocalPdf(btn, filename) {
 
     const link = document.createElement('a');
     link.href = filename;
-    link.setAttribute('download', filename);
+    link.setAttribute('download', downloadName || filename.split('/').pop());
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);

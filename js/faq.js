@@ -104,7 +104,7 @@ function renderQuickAccess(container, quickAccess) {
                 {
                     type: 'button',
                     className: item.cardClass,
-                    onClick: (event) => downloadLocalPdf(event.currentTarget, item.filename)
+                    onClick: (event) => downloadLocalPdf(event.currentTarget, item.filename, item.downloadName)
                 },
                 [
                     el('div', { className: item.iconBoxClass }, [

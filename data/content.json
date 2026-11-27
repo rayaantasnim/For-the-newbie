@@ -38,7 +38,7 @@
       }
     ],
     "image": {
-      "src": "hero.jpg",
+      "src": "assets/images/hero.jpg",
       "alt": "Hero Coding Universe"
     }
   },
@@ -48,7 +48,7 @@
     "title": "Unlock your ultimate coding superpower today.",
     "description": "Stop wasting hours scrolling through random tutorials. This specific blueprint takes you from absolute beginner to Olympiad glory. It eliminates guesswork so you build real skills faster, giving you total structural clarity across languages and frameworks.",
     "image": {
-      "src": "intro.jpg",
+      "src": "assets/images/intro.jpg",
       "alt": "Coding Workspace Intro"
     },
     "highlights": [
@@ -89,12 +89,12 @@
       ],
       "cta": {
         "label": "Download Platforms PDF",
-        "href": "Platforms.pdf",
+        "href": "assets/pdfs/Platforms.pdf",
         "download": "Platforms.pdf",
         "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-cyan-500 text-slate-950 font-extrabold text-xs sm:text-sm hover:bg-cyan-400 transition-all shadow-lg shadow-cyan-500/20"
       },
       "image": {
-        "src": "platforms.jpg",
+        "src": "assets/images/platforms.jpg",
         "alt": "Platforms Preview"
       }
     },
@@ -129,12 +129,12 @@
       ],
       "cta": {
         "label": "Download Extensions PDF",
-        "href": "Extensions.pdf",
+        "href": "assets/pdfs/Extensions.pdf",
         "download": "Extensions.pdf",
         "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-indigo-600 text-white font-extrabold text-xs sm:text-sm hover:bg-indigo-500 transition-all shadow-lg shadow-indigo-600/20"
       },
       "image": {
-        "src": "extensions.jpg",
+        "src": "assets/images/extensions.jpg",
         "alt": "Extensions Preview"
       }
     },
@@ -165,12 +165,12 @@
       ],
       "cta": {
         "label": "Download Web Dev PDF",
-        "href": "1. Web Development Core Topics.pdf",
+        "href": "assets/pdfs/1. Web Development Core Topics.pdf",
         "download": "1. Web Development Core Topics.pdf",
         "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-teal-500 text-slate-950 font-extrabold text-xs sm:text-sm hover:bg-teal-400 transition-all shadow-lg shadow-teal-500/20"
       },
       "image": {
-        "src": "webdev.jpg",
+        "src": "assets/images/webdev.jpg",
         "alt": "Web Dev Preview"
       }
     },
@@ -199,19 +199,19 @@
       ],
       "cta": {
         "label": "Download Future PDF",
-        "href": "2. My planning for future.pdf",
+        "href": "assets/pdfs/2. My planning for future.pdf",
         "download": "2. My planning for future.pdf",
         "buttonClass": "glow-btn w-full sm:w-auto px-6 py-3.5 sm:px-7 sm:py-4 rounded-2xl bg-purple-600 text-white font-extrabold text-xs sm:text-sm hover:bg-purple-500 transition-all shadow-lg shadow-purple-600/20"
       },
       "image": {
-        "src": "planning.jpg",
+        "src": "assets/images/planning.jpg",
         "alt": "Planning Preview"
       }
     }
   ],
   "finalCta": {
     "image": {
-      "src": "github.jpg",
+      "src": "assets/images/github.jpg",
       "alt": "GitHub Hub"
     },
     "title": "Ready to conquer your future?",
